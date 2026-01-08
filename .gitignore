@@ -1,0 +1,8 @@
+# Ignore VSCode settings
+.vscode/
+
+# Ignore Maven target folder
+target/
+
+# Optional: ignore OS-specific files
+.DS_Store
